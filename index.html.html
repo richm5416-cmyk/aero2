@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aero AI – Smarter Video Editing</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #fff;
+        font-family: 'Inter', sans-serif;
+        color: #000;
+    }
+
+    /* NAV */
+    nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px 60px;
+        background: rgba(255,255,255,0.7);
+        backdrop-filter: blur(18px);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid #eaeaea;
+    }
+
+    .logo-area {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .logo-area img {
+        height: 100px;     /* Perfect logo size */
+        width: auto;
+        object-fit: contain;
+        border-radius: 8px; /* Optional: Remove this if your logo shouldn't be rounded */
+    }
+
+    .logo-text {
+        font-size: 26px;
+        font-weight: 800;
+    }
+
+    nav a.button {
+        padding: 10px 22px;
+        background: #5AC8FA;
+        color: white;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    /* HERO */
+    .hero {
+        display: flex;
+        align-items: center;
+        padding: 80px 60px;
+        gap: 60px;
+    }
+
+    .hero h1 {
+        font-size: 54px;
+        font-weight: 800;
+        line-height: 1.1;
+    }
+    .hero p {
+        font-size: 20px;
+        opacity: 0.7;
+        margin: 20px 0 30px;
+    }
+
+    .hero .cta {
+        padding: 14px 26px;
+        background: #5AC8FA;
+        color: white;
+        border-radius: 14px;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    /* TEXT CARD */
+    .text-card {
+        width: 100%;
+        padding: 50px;
+        border-radius: 28px;
+        background: rgba(245,245,245,0.8);
+        border: 1px solid #eaeaea;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 8px 22px rgba(0,0,0,0.06);
+    }
+
+    /* FEATURE BLOCKS */
+    .feature {
+        display: flex;
+        align-items: center;
+        padding: 110px 60px;
+        gap: 70px;
+    }
+    .feature:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .feature h2 {
+        font-size: 34px;
+        font-weight: 800;
+        margin-bottom: 15px;
+    }
+    .feature p {
+        font-size: 18px;
+        opacity: 0.75;
+        max-width: 480px;
+    }
+
+    /* WAITLIST */
+    .waitlist {
+        padding: 120px 60px;
+        text-align: center;
+        background: rgba(240,240,240,0.7);
+        backdrop-filter: blur(8px);
+    }
+
+    .waitlist h2 {
+        font-size: 40px;
+        font-weight: 800;
+    }
+    .waitlist p {
+        font-size: 20px;
+        opacity: 0.75;
+        max-width: 600px;
+        margin: 10px auto 30px;
+    }
+    .waitlist a {
+        padding: 16px 28px;
+        background: #5AC8FA;
+        color: white;
+        text-decoration: none;
+        border-radius: 16px;
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <div class="logo-area">
+        <img src="Aero.png" alt="Aero AI Logo"> <!-- Put your logo file here -->
+        <span class="logo-text"></span>
+    </div>
+    <a class="button" href="YOUR_GOOGLE_FORM_LINK" target="_blank">Join Waitlist</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>The AI That Edits Your Videos<br>Better Than Humans</h1>
+        <p>Aero AI scans your footage, finds the best moments, deletes boring parts, adds timing cuts, and rebuilds your video automatically.</p>
+        <a class="cta" href="YOUR_GOOGLE_FORM_LINK" target="_blank">Join Waitlist</a>
+    </div>
+
+    <div class="text-card">
+        <h2 style="font-size: 28px; margin-bottom: 10px;">Smart Video Breakdown</h2>
+        <p style="font-size: 18px; opacity: .7;">
+            Instead of a hero image, this panel describes what the viewer sees:
+            Aero detects emotions, energy spikes, funny moments, fast action, and important dialogue — generating an edit structure instantly.
+        </p>
+    </div>
+</section>
+
+<!-- FEATURE 1 -->
+<section class="feature">
+    <div>
+        <h2>Finds the Best Moments Automatically</h2>
+        <p>Aero’s “Highlight Engine” locates your video’s peak moments using audio cues, facial expressions, movement intensity, and pacing analysis.</p>
+    </div>
+
+    <div class="text-card">
+        <h2>Highlight Engine</h2>
+        <p>
+            Instead of an image, this card explains what the feature would show:
+            A dynamic timeline preview with smart markers showing the best clips.
+        </p>
+    </div>
+</section>
+
+<!-- FEATURE 2 -->
+<section class="feature">
+    <div>
+        <h2>Removes Dead Space Instantly</h2>
+        <p>Aero cuts silent parts, mistakes, stutters, and slow segments — just like a real editor would, but automatically.</p>
+    </div>
+
+    <div class="text-card">
+        <h2>Auto-Cut Visualization</h2>
+        <p>
+            This represents where an image would go: a cutting timeline with gaps removed and speech patterns analyzed in real time.
+        </p>
+    </div>
+</section>
+
+<!-- FEATURE 3 -->
+<section class="feature">
+    <div>
+        <h2>Edits With Human-Like Timing</h2>
+        <p>Aero intelligently adjusts pacing, transitions, and scene flow so your video feels professionally edited.</p>
+    </div>
+
+    <div class="text-card">
+        <h2>Human Timing Engine</h2>
+        <p>
+            A simulation of clean transitions, beat-based cuts, and rhythm-aware editing that mirrors human creative decisions.
+        </p>
+    </div>
+</section>
+
+<!-- WAITLIST -->
+<section class="waitlist">
+    <h2>Be the First to Use Aero AI</h2>
+    <p>Join our waitlist to get early access to the smartest video-editing AI ever made.</p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeN-2MQCnyT7VbPxAUguVC1B-L2kGDPJxDeVKtLowhA4vJDaA/viewform?usp=dialog" target="_blank">Join Waitlist</a>
+</section>
+
+</body>
+</html>
